@@ -1,0 +1,12 @@
+dir: "{{.InterfaceDir}}"
+filename: mocks_test.go
+pkgname: "{{.SrcPackageName}}"
+formatter: goimports
+template: testify
+packages:
+  ip2location-home-assignment/internal/ip2country/service:
+    config:
+      all: true
+  ip2location-home-assignment/internal/ip2country/transport/http:
+    config:
+      all: true
